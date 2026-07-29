@@ -1,0 +1,2 @@
+*{box-sizing:border-box;margin:0;padding:0}.people{grid-template-columns:repeat(2,1fr);gap:30px 40px;margin:0 auto;padding:30px 35px;display:grid}@media (width>=1000px){.people{grid-template-columns:repeat(4,1fr)}}.person__photo{border-radius:50%;position:relative}.person__img{width:200px;height:200px;display:block}.person__rank{position:absolute}
+/*# sourceMappingURL=fs-jul26_css-practice-yakimov.79572f2f.css.map */

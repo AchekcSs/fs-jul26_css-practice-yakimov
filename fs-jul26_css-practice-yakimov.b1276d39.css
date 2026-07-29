@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.people {
+  grid-template-columns: repeat(2, 1fr);
+  display: grid;
+}
+/*# sourceMappingURL=fs-jul26_css-practice-yakimov.b1276d39.css.map */
